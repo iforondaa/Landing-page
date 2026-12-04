@@ -20,7 +20,7 @@ describe('Formulario "Quiero colaborar" ↔ contrato', () => {
   it('usa los placeholders de la especificación', () => {
     expect(Object.fromEntries(CAMPOS.map((c) => [c.nombre, c.placeholder]))).toEqual({
       nombre_completo: 'ej. Antonio Machado Ruiz',
-      email: 'ejemplo@banobras.gob.mx',
+      email: 'ejemplo@gmail.com',
       telefono: 'ej. 554-365-0920',
       area_adscripcion: 'ej. Dirección de Crédito',
       comentario_propuesta: 'ej. Me gustaría proponer pláticas sobre prestaciones laborales.',
