@@ -41,7 +41,7 @@ const largo = (texto) => [...texto].length;
 export const CAMPOS = Object.freeze([
   { nombre: 'nombre_completo', etiqueta: 'Nombre completo', placeholder: 'ej. Antonio Machado Ruiz',
     attrs: { type: 'text', autocomplete: 'name' }, ancho: 'completo' },
-  { nombre: 'email', etiqueta: 'Correo electrónico', placeholder: 'ejemplo@banobras.gob.mx',
+  { nombre: 'email', etiqueta: 'Correo electrónico', placeholder: 'ejemplo@gmail.com',
     attrs: { type: 'email', autocomplete: 'email', inputmode: 'email', autocapitalize: 'off', spellcheck: 'false' }, ancho: 'completo' },
   { nombre: 'telefono', etiqueta: 'Teléfono', placeholder: 'ej. 554-365-0920',
     attrs: { type: 'tel', autocomplete: 'tel-national', inputmode: 'tel' } },

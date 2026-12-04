@@ -24,7 +24,7 @@ Desarrollo de un sitio web de una sola página (Landing Page) enfocado en la lec
 ### 2.3 Formulario "Quiero Colaborar"
 - **Campos obligatorios**:
   - `nombre_completo` (Placeholder explicativo: "ej. Antonio Machado Ruiz")
-  - `email` (Placeholder explicativo: "ejemplo@banobras.gob.mx")
+  - `email` (Placeholder explicativo: "ejemplo@gmail.com"; *antes «ejemplo@banobras.gob.mx», cambiado el 2026-12-03*)
 - **Campos opcionales**:
   - `telefono` (Placeholder explicativo: "ej. 554-365-0920")
   - `area_adscripcion` (Placeholder explicativo: "ej. Dirección de Crédito")
